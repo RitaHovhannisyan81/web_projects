@@ -1,0 +1,155 @@
+@charset "windows-1251";
+body {
+    background-color: #EEEEEE;
+}
+
+th, td, p, ul, ol, li, dl, dt, dd {
+    font-family: Verdana, Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    line-height: 18px;
+}
+
+h3, h4, h5, p, ul, ol, dl, pre, blockquote {
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+small {
+    font-family: Verdana, Arial, Helvetica, sans-serif;
+    font-size: 9px;
+    line-height: 12px;
+}
+
+a:link, a:active {
+    text-decoration: none;
+    color: #006699;
+}
+
+a:visited {
+    text-decoration: none;
+    color: #003399;
+}
+
+a:hover {
+    text-decoration: underline;
+    color: #DD6900;
+}
+
+a[target="_blank"] {
+    background-color: #FFFF99;
+}
+
+a {
+    background-color: expression((this.getAttribute("target") && this.getAttribute("target")=="_blank") ? "#FFFF99" : "transparent");
+}
+
+hr {
+    height: 0px;
+    border: solid #D1D7DC 0px;
+    border-top-width: 1px;
+}
+
+h3 {
+    font-weight: bold;
+    font-size: 18px;
+    font-family: "Trebuchet MS", Verdana, Arial, Helvetica, sans-serif;
+    text-decoration: none;
+    line-height: 120%;
+    color: #000000;
+}
+
+h4 {
+    font-weight: bold;
+    font-size: 16px;
+    font-family: "Trebuchet MS", Verdana, Arial, Helvetica, sans-serif;
+    text-decoration: none;
+    line-height: 120%;
+    color: #000000;
+}
+
+h5 {
+    font-weight: bold;
+    font-size: 14px;
+    font-family: "Trebuchet MS", Verdana, Arial, Helvetica, sans-serif;
+    text-decoration: none;
+    line-height: 120%;
+    color: #000000;
+}
+
+pre {
+    font-family: sans-serif;
+    font-size: 11px;
+    color: #006600;
+    background-color: #FAFAFA;
+    border: #D1D7DC;
+    border-style: solid;
+    border-left-width: 1px;
+    border-top-width: 1px;
+    border-right-width: 1px;
+    border-bottom-width: 1px;
+}
+
+blockquote {
+    font-family: Verdana, Arial, Helvetica, sans-serif;
+    font-size: 11px;
+    color: #444444;
+    line-height: 125%;
+    background-color: #FAFAFA;
+    border: #D1D7DC;
+    border-style: solid;
+    border-width: 1px;
+}
+
+form {
+    margin: 0px;
+}
+
+input, textarea, select {
+    color: #000000;
+    background-color: #FFFFFF;
+    font: normal 12px Verdana, Arial, Helvetica, sans-serif;
+    border-color: #000000;
+    border-width: 1px;
+}
+
+input {
+    text-indent: 2px;
+}
+
+input.button {
+    background-color: #EFEFEF;
+    color: #000000;
+    font-size: 11px;
+    font-family: Verdana, Arial, Helvetica, sans-serif;
+    border-width: 1px;
+}
+
+input.mainoption {
+    background-color: #FAFAFA;
+    font-weight: bold;
+}
+
+input.liteoption {
+    background-color: #FAFAFA;
+    font-weight: normal;
+}
+
+.tab1 {
+    background-color: #FFFFFF;
+    margin: 0px;
+    border-style: dotted;
+    border-color: #0033FF;
+    border-width: 1px;
+    border-collapse: collapse;
+    border-spacing: 0px;
+}
+
+.tab2 {
+    background-color: #FFEEEE;
+    margin: 0px;
+    border-style: solid;
+    border-color: #0033FF;
+    border-width: 1px;
+    border-collapse: collapse;
+    border-spacing: 0px;
+}

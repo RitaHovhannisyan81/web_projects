@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Class</title>
+</head>
+<body>
+<button type="submit" name="submit" id="start">start</button>
+<button type="submit" name="submit" id="stop">stop</button>
+
+<script>
+class Circle {
+    constructor() {
+        this.num = 150;
+        this.size = this.generator();
+        this.color = this.randomColor();
+        this.radius = 50;
+        this.px = "px";
+        this.percent = "%";
+        this.top = this.generator(window.innerHeight - this.size);
+        this.left = this.generator(window.innerWidth - this.size);
+    }
+
+    create_circle(i) {
+        let div = document.createElement("div");
+        document.body.appendChild(div);
+        div.style.width = this.size + this.px;
+        div.style.position = "absolute";
+        div.style.top = this.top + this.px;
+        div.style.left = this.left + this.px;
+        div.style.height = this.size + this.px;
+        div.style.backgroundColor = this.color;
+        div.style.borderRadius = this.radius + this.percent;
+        div.setAttribute("id", "ball_" + i);
+    }
+
+    randomColor() {
+        let rgb = "RGB(";
+        for (let i = 0; i < 3; ++i) {
+            rgb += this.generator(255);
+            if (i === 2)
+                rgb += ")";
+            else
+                rgb += ", ";
+        }
+        return rgb
+    }
+
+    generator(num = this.num) {
+        return parseInt(Math.random() * num);
+    }
+}
+
+
+let si;
+let start = document.getElementById('start');
+let stop = document.getElementById('stop');
+start.onclick = () => {
+    let i = 0;
+    si = setInterval(function () {
+        let circle_black = new Circle();
+        circle_black.create_circle(i);
+        i++;
+        getBall();
+    }, 1000);
+};
+
+stop.onclick = () => {
+    clearInterval(si);
+};
+
+
+function getBall() {
+    let ball = document.getElementsByClassName("ball");
+    ball.addEventListener('click', function () {
+        console.log(this)
+    });
+}
+</script>
+</body>
+</html>

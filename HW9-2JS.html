@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>HW9-2JS</title>
+	<meta charset="utf-8">
+	<style>
+	.div {
+		width: 500px;
+		height: auto;
+		border: 1px solid black;
+		display:flex;
+		flex-wrap:wrap;
+		justify-content:space-around;
+		margin-bottom:2%;		
+	}
+ #circle {
+		width: 100px;
+		height: 100px;
+		border: 1px solid black;
+		border-radius: 100px;
+		background-color: green;
+	}
+
+
+
+	</style>
+</head>
+<body>
+<!--input id="inp"  type="number" onChange="createCircles()"-->
+<input id="inp"  type="number">
+<button  id="myBtn" onclick="createCircles()">Submit</button>
+<br><br><br>
+<div class="div" id='d'></div>
+<br><br><br>
+<script>
+//1.
+
+var ar = ['mouse','click','monitor','program','developer','application'];
+var empty = [];
+
+function upCase(arr) {
+	for(var i=0; i<arr.length; i++){
+  empty.push(arr[i].charAt(0).toUpperCase()+arr[i].slice(1));
+ 
+}
+return empty.join(' ');
+}
+document.write(upCase(ar));
+
+
+
+//2.
+
+function createCircles(){
+	var x = document.getElementById('inp').value;
+	document.getElementById('d').innerHTML="";
+    //var y = document.getElementById('div');
+	var max = 1;
+	var min = 0;
+	 
+	for (var z=1; z<=x; z++){
+	 var n = Math.floor(Math.random()*(max-min+1)+min);
+   document.getElementById('d').innerHTML +="<button onclick = 'getLoser(this.name)' type='submit' id='circle' name='"+n+"'></button>";	
+
+
+     
+    }
+}
+function getLoser(a){
+ if( a == 0){
+    document.getElementById('circle').style.backgroundColor = 'red';                                                    //function getLoser(button, color){
+      } else {
+       a==1;
+	   
+	  document.getElementById('circle').style.backgroundColor = 'green';   
+// if (button.style.backgroundColor == "red") {
+         document.getElementById("circle").disabled = true;
+  
+   
+    }
+}	
+
+	
+	
+
+
+
+
+
+</script>
+
+</body>
+</html>

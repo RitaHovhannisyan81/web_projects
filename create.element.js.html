@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title></title>
+</head>
+<body>
+	<div id="dd"></div>
+	<button onclick="myFunc()"> Try it</button>
+<script>
+	(function(){
+		var elem = document.createElement("div");
+		content = document.createTextNode("i am text");
+		elem.appendChild(content);
+		document.getElementById("dd").appendChild(elem);
+	})();
+
+	function myFunc(){
+		var btn = document.createElement("Button");
+		document.body.appendChild(btn);
+
+		var select =document.createElement("Select");
+		document.body.appendChild(select);
+		var option = document.createElement("Option");
+		con = document.createTextNode("hi");
+		option.appendChild(con);
+		select.appendChild(option);
+	}
+
+
+
+
+</script>
+</body>
+</html>

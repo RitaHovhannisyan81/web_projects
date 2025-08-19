@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>HW5JS</title>
+	<meta charset="utf-8">
+</head>
+<body>
+<button onclick="MyFunc()">1. Click me to see confirm function</button>
+<br> <br> <br>
+<button onclick="second()">2. Click me to see prompt function</button>
+<br> <br> <br>
+<button onclick="third()">3. Click me to see prompt function(/ 3)</button>
+<br> <br> <br>
+<button onclick="fourth()">4. Click me to see prompt function of variable types</button>
+<br> <br> <br> 
+
+
+
+
+<p id="number"></p>
+
+
+<p id="demo"></p>
+<p id="demo1"></p>
+<p id="demo2"></p>
+<p id="demo3"></p>
+<p id="demo4"></p>
+<p id="demo5"></p>
+<p id="demo6"></p>
+<p id="demo7"></p>
+<p id="demo8"></p>
+<p id="demo9"></p>
+<p id="demo10"></p>
+
+<script>
+	function MyFunc(){
+		
+		var r = confirm("Press a button!");
+		if (r == true) {
+			alert("You pressed OK!");}
+			else {
+				alert("You pressed cansel!");
+			}
+	}
+
+
+function second(){
+	var prom = prompt("Please enter any number");
+	
+	if (prom % 2 == 0) {
+     document.getElementById("number").innerHTML = "You are entered following value  " + prom + " which is even number";
+	}
+	
+
+	else if(prom % 2 != 0) { 
+		document.getElementById("number").innerHTML = 
+    "You are entered following value  " + prom + " which is odd number";
+	}
+	  if  (typeof prom === 'string' ) {
+	 document.getElementById("number").innerHTML = "This is not a number!";
+	 }
+}
+
+function third(){
+	 var num1 = prompt("Enter first number");
+	 var num2 = prompt("Enter second number");
+	 var res = num1 + num2;
+	
+	 if (res % 3 == 0) {
+	 	alert("True");
+      }
+     else if (res % 3 != 0) {
+     	alert("False");
+     } 
+}
+
+function fourth(){
+	var str = 'Hello';
+	var next = prompt("Enter any symbol");	
+	if (str === next) {
+		alert("They are both strings!");
+	}
+	else{
+		alert ("The type of the symbol which you entered is different!");
+	}
+	
+	
+	}
+
+	function getMonthString(num){
+
+    var month;
+    switch(num){
+	    case 11:
+    	case 0:
+		case 1:		
+    	month="season- winter";
+    	break;
+		
+		
+		
+    	case 2:
+		case 3:
+		case 4:
+    	month="season- spring ";
+    	break;
+    	case 5:
+		case 6:
+		case 7:
+    	month="season- summer ";
+    	break;
+    	case 8:
+		case 9:
+		case 10:
+    	month="autumn- spring ";
+    	break;
+    	
+    	default:
+    	month="Invalid month";
+
+}
+ return month;
+}
+     
+	theDate = new Date();	
+	document.write("The month is  ",getMonthString(theDate.getMonth()));
+	
+document.getElementById("demo").innerHTML = Math.PI;
+document.getElementById("demo1").innerHTML = Math.round(4.4);
+document.getElementById("demo2").innerHTML = Math.pow(8,2);
+document.getElementById("demo3").innerHTML = Math.sqrt(64);
+document.getElementById("demo4").innerHTML = Math.abs(-7.6);
+document.getElementById("demo5").innerHTML = Math.ceil(4.4);
+document.getElementById("demo6").innerHTML = Math.floor(4.7);
+document.getElementById("demo7").innerHTML = Math.sin(90 * Math.PI / 180);
+document.getElementById("demo8").innerHTML = Math.cos(0 * Math.PI /180);
+document.getElementById("demo9").innerHTML = Math.min(0, 455, -89, -954, 16);
+document.getElementById("demo10").innerHTML = Math.max(78, -93, 26, -6, 769);
+
+
+</script>
+
+</body>
+</html>

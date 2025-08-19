@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title></title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        .button, .equal, .clean, .remove,.dot, .percent {
+            width: 50px;
+            height: 50px;
+            font-size: 25px;
+            margin: 2px;
+            cursor: pointer;
+        }
+
+        .remove {
+            width: 100%;
+        }
+
+        .text {
+            width: 210px;
+            margin: 5px;
+            font-size: 25px;
+            padding: 5px;
+        }
+    </style>
+</head>
+<body>
+<div class="main">
+    <form name="form">
+        <input type="text" class="text" name="text"
+               placeholder="0">
+    </form>
+    <table>
+        <tr>
+            <td>
+                <input type="button" class="button op" value="+"></td>
+            <td><input type="button" class="button op" value="-"></td>
+            <td><input type="button" class="button op" value="/"></td>
+            <td><input type="button" class="button op" value="*"></td>
+
+        </tr>
+        <tr>
+            <td colspan="2">
+                <input type="button" class="remove" value="<-"></td>
+            <td><input type="button" class="percent" value="%"></td>
+            <td><input type="button" class="dot" value="."></td>
+
+        </tr>
+        <tr>
+            <td><input type="button" class="button" value="7"></td>
+            <td><input type="button" class="button" value="8"></td>
+            <td><input type="button" class="button" value="9"></td>
+            <td><input type="button" class="clean" value="c"></td>
+        </tr>
+        <tr>
+            <td><input type="button" class="button" value="4"></td>
+            <td><input type="button" class="button" value="5"></td>
+            <td><input type="button" class="button" value="6"></td>
+            <td><input type="button" class="equal" value="="></td>
+        </tr>
+        <tr>
+            <td><input type="button" class="button" value="0"></td>
+            <td><input type="button" class="button" value="1"></td>
+            <td><input type="button" class="button" value="2"></td>
+            <td><input type="button" class="button" value="3"></td>
+
+        </tr>
+    </table>
+</div>
+<script src="init.js"></script>
+</body>
+</html>

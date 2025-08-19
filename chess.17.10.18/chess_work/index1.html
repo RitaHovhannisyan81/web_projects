@@ -1,0 +1,27 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN""http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <title>Nshan shaxmat</title>
+    <meta content="text/html; charset=utf-8" http-equiv="content-Type"/>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <script type="text/javascript" src="nshan1.js"></script>
+    <script type="text/javascript" src="nshan2.js"></script>
+</head>
+<body>
+
+<form name="chessFormId" id="chessFormId">
+    <div align="center">
+        <div id="chessDivId" style="width:328px"></div>
+        <p><span id="chessDivIdSpan" style="color:green"></span></p>
+        <input id="chessUndoId" type="button" value="возвращать ход"/>
+        <p id="notId"></p>
+    </div>
+</form>
+<script type="text/javascript">
+    SetDiagram("chessDivId",
+        "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "chessUndoId", "notId");
+</script>
+
+</body>
+</html>

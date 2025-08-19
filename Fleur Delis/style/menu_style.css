@@ -1,0 +1,21 @@
+#vote{
+    display: flex;
+}
+#no_es a{
+    width: 300px;
+    height: 50px;
+    color: #dab765;
+    margin: auto;
+    text-align: center;
+}
+#no_es a :hover{
+    background: #bc944a;
+}
+#no_es{
+    background-color: black;
+    width: 655px;
+    position: absolute;
+    z-index: 11;
+    margin-top: 210px;
+    margin-left: -263px;
+}

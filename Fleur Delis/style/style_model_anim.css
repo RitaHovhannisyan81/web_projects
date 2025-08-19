@@ -1,0 +1,25 @@
+.menu-item{
+    position: relative;
+    cursor: pointer;
+    width: 186px;
+    height: 250px;
+    margin-top: -250px;
+    display: flex;
+
+}
+.submenu{
+    background: rgba(141, 133, 111, 0.38);
+    width: 186px;
+    height: 250px;
+    border-radius: 5px;
+}
+.anim_icon{
+    width: 139px;
+    height: 34px;
+    background: #ffffff;
+    border-radius: 50px;
+    margin: 189px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

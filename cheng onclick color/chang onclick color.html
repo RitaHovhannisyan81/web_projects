@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>chang color onclick</title>
+	<meta charset="utf-8">
+	<link rel ="stylesheet" href="cheng color.css">
+	</head>
+	<body>
+	
+	<div class='box'>
+	
+	<a onclick="changecolor('red')" id="red">#ff0000</a>
+	<a onclick="changecolor('blue')" id="blue">#3498db</a>
+	<a onclick="changecolor('green')" id="green">#2ecc71</a>
+	<a onclick="changecolor('gray')" id="gray">#34495e</a>
+	<a onclick="changecolor('yellow')" id="yellow">#f1c40f</a>
+	<a onclick="changecolor('orange')" id="orange">#e67e22</a>
+	
+	</div>
+	
+	<script>
+	function changecolor(id){
+	document.body.style.background=document.getElementById(id).innerHTML;
+	}
+	</script>
+	</body>
+	</html>
